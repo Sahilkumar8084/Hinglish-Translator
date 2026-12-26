@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Hinglish Reader",
+  "version": "1.0",
+  "description": "Website ka English text Hinglish me padho.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" }
+}
